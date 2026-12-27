@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!appcast.xml
+!Miri-*.zip
+!Miri-*.dmg
